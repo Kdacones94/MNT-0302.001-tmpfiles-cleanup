@@ -1,0 +1,20 @@
+{
+  "id": "MNT-0302.001",
+  "name": "tmpfiles-cleanup",
+  "submodule_dir": "submodules/MNT-0302.001-tmpfiles-cleanup",
+  "repository": "https://github.com/Kdacones94/MNT-0302.001-tmpfiles-cleanup.git",
+  "superproject": "https://github.com/Kdacones94/Debian-Systemd-Example-Services.git",
+  "category": "Storage & Filesystems",
+  "action": "Maintenance",
+  "subsystem": "03",
+  "task": "02",
+  "variant": "001",
+  "dependencies": [
+    "systemd",
+    "coreutils",
+    "gawk"
+  ],
+  "os": "Debian 13 (Trixie)",
+  "version": "1.0.0",
+  "safe_dry_run": true
+}
