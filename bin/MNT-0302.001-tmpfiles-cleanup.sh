@@ -7,12 +7,13 @@
 # Description: Manages a systemd-tmpfiles drop-in for age-based staging cleanup and checks disk utilization.
 # Safe-DryRun: Yes (--dry-run supported)
 
-set -euo pipefail
+set -Eeuo pipefail
 IFS=$'\n\t'
 
 # --- Readonly Variables ---
 readonly SCRIPT_ID="MNT-0302.001"
 readonly ENV_FILE="/etc/default/MNT-0302.001-tmpfiles-cleanup"
+# shellcheck disable=SC2034 # Metadata constant retained for package inventory
 readonly REQUIRED_PACKAGES=(systemd coreutils gawk)
 
 # --- Global Variables ---
